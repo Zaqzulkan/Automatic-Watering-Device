@@ -78,8 +78,6 @@
   StaticJsonDocument<200> doc;
   String jsonString,jsonPayload;
 
-
-
   //DHT
   #define PINDHT 25
   #define TipeDHT 11
@@ -106,19 +104,6 @@
   //Parameter WiFi
   String ssid = "YOUR_WIFI_NAME";
   String password = "YOUR_WIFI_PASSWORD";
-
-  //Parameter URL
-  String accessTokenDHT = "YOUR_THINGSBOARD_TOKEN";
-  String urlDHT = "https://demo.thingsboard.io/api/v1/" + accessTokenDHT + "/telemetry";
-
-  String accessTokenSoil = "YOUR_THINGSBOARD_TOKEN";
-  String urlSoil = "https://demo.thingsboard.io/api/v1/" + accessTokenSoil + "/telemetry";
-
-  String accessTokenLDR = "YOUR_THINGSBOARD_TOKEN";
-  String urlLDR = "https://demo.thingsboard.io/api/v1/" + accessTokenLDR + "/telemetry";
-
-  String accessTokenSR04 = "YOUR_THINGSBOARD_TOKEN";
-  String urlSR04 = "https://demo.thingsboard.io/api/v1/" + accessTokenSR04 + "/telemetry";
 
   //Parameter MQTT
   String MQTTServer = "localhost";
@@ -165,7 +150,7 @@ void loop()
   OLEDdanMekanisme(); //Display OLED dan Mekanisme kerja
 
   //Com by HTTP
-  DataToThingsboard(); //Sambungin ke Thingsboard juga
+  //DataToThingsboard(); //Sambungin ke Thingsboard juga
 
   
 }
@@ -294,7 +279,24 @@ void OLEDdanMekanisme()
   
 }
 
-void DataToThingsboard()
+  //Parameter URL
+  /*String accessTokenDHT = "YOUR_THINGSBOARD_TOKEN";
+  String urlDHT = "https://demo.thingsboard.io/api/v1/" + accessTokenDHT + "/telemetry";
+
+  String accessTokenSoil = "YOUR_THINGSBOARD_TOKEN";
+  String urlSoil = "https://demo.thingsboard.io/api/v1/" + accessTokenSoil + "/telemetry";
+
+  String accessTokenLDR = "YOUR_THINGSBOARD_TOKEN";
+  String urlLDR = "https://demo.thingsboard.io/api/v1/" + accessTokenLDR + "/telemetry";
+
+  String accessTokenSR04 = "YOUR_THINGSBOARD_TOKEN";
+  String urlSR04 = "https://demo.thingsboard.io/api/v1/" + accessTokenSR04 + "/telemetry";
+*/
+
+
+
+
+/*void DataToThingsboard()
 {
   WiFiClientSecure *clientDHT = new WiFiClientSecure; //DHT
   WiFiClientSecure *clientSoil = new WiFiClientSecure; //Soil
@@ -341,6 +343,6 @@ void DataToThingsboard()
   delay(10000);
 
 
-}
+}*/
 
 
